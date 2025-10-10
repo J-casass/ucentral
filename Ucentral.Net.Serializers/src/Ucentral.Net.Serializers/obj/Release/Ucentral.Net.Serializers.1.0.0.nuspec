@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Ucentral.Net.Serializers</id>
+    <version>1.0.0</version>
+    <title>Serializers Ucentral</title>
+    <authors>Javier Casas</authors>
+    <license type="file">License.md</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <icon>Ucentral.png</icon>
+    <description>CThis labrary contains the interfaces and implementations for the generic Serialization.</description>
+    <copyright>Javier Casas</copyright>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Ucentral.Net.Core.Abstractions" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="10.0.0-rc.1.25451.107" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Options" version="9.0.9" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Options.ConfigurationExtensions" version="9.0.9" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Options.DataAnnotations" version="9.0.9" exclude="Build,Analyzers" />
+        <dependency id="Newtonsoft.Json" version="13.0.4" exclude="Build,Analyzers" />
+        <dependency id="NodaTime.Serialization.JsonNet" version="3.2.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\bin\Release\net8.0\Ucentral.Net.Serializers.dll" target="lib\net8.0\Ucentral.Net.Serializers.dll" />
+    <file src="C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\License.md" target="\License.md" />
+    <file src="C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\Ucentral.png" target="\Ucentral.png" />
+  </files>
+</package>

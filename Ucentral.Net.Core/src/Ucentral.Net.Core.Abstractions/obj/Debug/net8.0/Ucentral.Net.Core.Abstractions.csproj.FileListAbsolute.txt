@@ -1,0 +1,12 @@
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\bin\Debug\net8.0\Ucentral.Net.Core.Abstractions.deps.json
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\bin\Debug\net8.0\Ucentral.Net.Core.Abstractions.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\bin\Debug\net8.0\Ucentral.Net.Core.Abstractions.pdb
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\obj\Debug\net8.0\Ucentral.Net.Core.Abstractions.csproj.AssemblyReference.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\obj\Debug\net8.0\Ucentral.Net.Core.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\obj\Debug\net8.0\Ucentral.Net.Core.Abstractions.AssemblyInfoInputs.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\obj\Debug\net8.0\Ucentral.Net.Core.Abstractions.AssemblyInfo.cs
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\obj\Debug\net8.0\Ucentral.Net.Core.Abstractions.csproj.CoreCompileInputs.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\obj\Debug\net8.0\Ucentral.Net.Core.Abstractions.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\obj\Debug\net8.0\refint\Ucentral.Net.Core.Abstractions.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\obj\Debug\net8.0\Ucentral.Net.Core.Abstractions.pdb
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core.Abstractions\obj\Debug\net8.0\ref\Ucentral.Net.Core.Abstractions.dll

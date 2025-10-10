@@ -1,0 +1,7 @@
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\tests\Ucentral.Net.Core.Test\bin\Debug\net9.0\.msCoverageSourceRootsMapping_Ucentral.Net.Core.Test
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\tests\Ucentral.Net.Core.Test\bin\Debug\net9.0\CoverletSourceRootsMapping_Ucentral.Net.Core.Test
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\tests\Ucentral.Net.Core.Test\obj\Debug\net9.0\Ucentral.Net.Core.Test.csproj.AssemblyReference.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\tests\Ucentral.Net.Core.Test\obj\Debug\net9.0\Ucentral.Net.Core.Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\tests\Ucentral.Net.Core.Test\obj\Debug\net9.0\Ucentral.Net.Core.Test.AssemblyInfoInputs.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\tests\Ucentral.Net.Core.Test\obj\Debug\net9.0\Ucentral.Net.Core.Test.AssemblyInfo.cs
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\tests\Ucentral.Net.Core.Test\obj\Debug\net9.0\Ucentral.Net.Core.Test.csproj.CoreCompileInputs.cache

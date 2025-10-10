@@ -1,0 +1,15 @@
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\bin\Debug\net8.0\Ucentral.Net.Core.deps.json
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\bin\Debug\net8.0\Ucentral.Net.Core.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\bin\Debug\net8.0\Ucentral.Net.Core.pdb
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\bin\Debug\net8.0\Ucentral.Net.Core.Abstractions.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\bin\Debug\net8.0\Ucentral.Net.Core.Abstractions.pdb
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\obj\Debug\net8.0\Ucentral.Net.Core.csproj.AssemblyReference.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\obj\Debug\net8.0\Ucentral.Net.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\obj\Debug\net8.0\Ucentral.Net.Core.AssemblyInfoInputs.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\obj\Debug\net8.0\Ucentral.Net.Core.AssemblyInfo.cs
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\obj\Debug\net8.0\Ucentral.Net.Core.csproj.CoreCompileInputs.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\obj\Debug\net8.0\Ucentral.46447D97.Up2Date
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\obj\Debug\net8.0\Ucentral.Net.Core.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\obj\Debug\net8.0\refint\Ucentral.Net.Core.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\obj\Debug\net8.0\Ucentral.Net.Core.pdb
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Core\src\Ucentral.Net.Core\obj\Debug\net8.0\ref\Ucentral.Net.Core.dll

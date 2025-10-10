@@ -1,0 +1,15 @@
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\bin\Release\net8.0\Ucentral.Net.Serializers.deps.json
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\bin\Release\net8.0\Ucentral.Net.Serializers.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\bin\Release\net8.0\Ucentral.Net.Serializers.pdb
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\bin\Release\net8.0\Ucentral.Net.Core.Abstractions.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\bin\Release\net8.0\Ucentral.Net.Core.Abstractions.pdb
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\obj\Release\net8.0\Ucentral.Net.Serializers.csproj.AssemblyReference.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\obj\Release\net8.0\Ucentral.Net.Serializers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\obj\Release\net8.0\Ucentral.Net.Serializers.AssemblyInfoInputs.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\obj\Release\net8.0\Ucentral.Net.Serializers.AssemblyInfo.cs
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\obj\Release\net8.0\Ucentral.Net.Serializers.csproj.CoreCompileInputs.cache
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\obj\Release\net8.0\Ucentral.A9733BCC.Up2Date
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\obj\Release\net8.0\Ucentral.Net.Serializers.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\obj\Release\net8.0\refint\Ucentral.Net.Serializers.dll
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\obj\Release\net8.0\Ucentral.Net.Serializers.pdb
+C:\Javier\UCentral\viceacademica\ucentral\Ucentral.Net.Serializers\src\Ucentral.Net.Serializers\obj\Release\net8.0\ref\Ucentral.Net.Serializers.dll
